@@ -1,0 +1,1 @@
+{"clips":[{"images":"frames/*.png","range":[1,97]},{"images":"frames/*.png","range":[97,229]},{"images":"frames/*.png","range":[229,321]},{"images":"frames/*.png","range":[321,420]},{"images":"frames/*.png","range":[420,504]},{"images":"frames/*.png","range":[504,577]}],"audio":{"path":"mix.wav","fade_out_ms":100}}

@@ -1,0 +1,16 @@
+{
+  "mode":"place", "region":"CITY    /    COUNTRY",
+  "title":"The Waterfront", "closing":"The Waterfront", "subtitle":"Old Town   •   River Walk",
+  "pins":[["01","Old Town",[-32,-8,2]],["02","River Walk",[130,-60,2]]],
+  "captions":[["OLD TOWN","The Approach"],["RIVERSIDE","At Street Level"],["ARCHITECTURE","The Bridge"],["WALKING ROUTE","Along the River"]],
+  "endpoints":["Old Town","River Walk"],
+  "route":[[-32,-8,2],[20,-8,2],[20,-60,2],[130,-60,2]],
+  "credit":["Illustrative 3D scene",""],
+  "views":[
+    [[250,-335,480],[190,-295,388],[53,-19,0],[53,-19,0],1.45,1.45],
+    [[-46,-47,18],[18,-47,14],[-32,-8,4],[35,-8,4],1.15,1.15],
+    [[20,-27,3],[20,-42,2],[20,-60,3],[20,-60,3],1.25,1.25],
+    [[76,-115,24],[80,-98,9],[83,-60,5],[83,-60,5],1.3,1.24],
+    [[228,-260,320],[210,-311,436],[53,-19,0],[53,-19,0],1.18,1.18]
+  ]
+}

@@ -1,0 +1,15 @@
+interface:
+  display_name: 3D City Journeys V3
+  short_description: Create vertical 3D films about places, landmarks, and routes
+  default_prompt: Use $3d-city-journeys-v3 to create a vertical 3D film about a place
+    of my choice, with a location-specific title, six cinematic shots, and a miniature
+    map finale.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

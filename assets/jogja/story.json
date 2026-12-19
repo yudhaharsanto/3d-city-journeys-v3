@@ -1,0 +1,8 @@
+{
+  "mode":"rail", "region":"YOGYAKARTA    /    INDONESIA",
+  "title":"Tugu Station", "closing":"Tugu Station", "subtitle":"Yogyakarta   •   Malioboro",
+  "pins":[["YK","Tugu Station",[0,0,11]],["JL","Malioboro",[235,-109,1]]],
+  "captions":[["KRL COMMUTER LINE","Yogyakarta"],["YOGYAKARTA STATION","KRL Platform"],["EAST ENTRANCE","Tugu Station"],["JALAN PASAR KEMBANG","To Malioboro"]],
+  "endpoints":["South Exit","Malioboro"],
+  "credit":["Map © OpenStreetMap contributors","openstreetmap.org/copyright"]
+}
